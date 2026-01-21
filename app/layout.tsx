@@ -1,14 +1,13 @@
-// src/app/layout.tsx
-import Script from 'next/script'; // Import Script
-import '@coinbase/onchainkit/styles.css'; // Style wajib OnchainKit
+import Script from 'next/script';
+import '@coinbase/onchainkit/styles.css';
 import './globals.css';
-import { Providers } from './providers'; // Pastikan provider wagmi ada
+import { Providers } from './providers';
 
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
-}) {
+}) { // <--- BAGIAN INI YANG TADI HILANG
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
